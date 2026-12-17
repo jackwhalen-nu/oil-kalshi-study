@@ -1,0 +1,5 @@
+model,correct,test_days,accuracy,p_vs_coin_flip
+Always most common,1,2,0.5,0.75
+Same as today,0,2,0.0,1.0
+Logistic regression (news),1,2,0.5,0.75
+Kalshi (chance up > 50%),0,2,0.0,1.0

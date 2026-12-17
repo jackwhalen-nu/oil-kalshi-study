@@ -1,0 +1,9 @@
+model,correct,test_days,accuracy,p_vs_coin_flip
+Kalshi read 23h before close,0,2,0.0,1.0
+Kalshi read 21h before close,1,2,0.5,0.75
+Kalshi read 18h before close,1,2,0.5,0.75
+Kalshi read 15h before close,2,2,1.0,0.25
+Kalshi read 12h before close,2,2,1.0,0.25
+Kalshi read 9h before close,2,2,1.0,0.25
+Kalshi read 6h before close,2,2,1.0,0.25
+Kalshi read 3h before close,2,2,1.0,0.25
